@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Sürpriz ❤️</title>
+<style>
+  body {
+    background: black;
+    color: white;
+    font-family: monospace;
+    overflow: hidden;
+  }
+  #text {
+    white-space: pre;
+    font-size: 20px;
+  }
+</style>
+</head>
+<body>
+
+<div id="text"></div>
+
+<script>
+let i = 1;
+
+function randomColor() {
+  return "hsl(" + Math.random() * 360 + ", 100%, 60%)";
+}
+
+function yaz() {
+  let div = document.getElementById("text");
+  let span = document.createElement("div");
+  span.style.color = randomColor();
+  span.textContent = i + ". seni seviyorum";
+  div.appendChild(span);
+  window.scrollTo(0, document.body.scrollHeight);
+  i++;
+}
+
+setInterval(yaz, 50);
+</script>
+
+</body>
+</html>
